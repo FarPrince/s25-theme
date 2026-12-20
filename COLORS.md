@@ -30,7 +30,7 @@ Theme: **Fog Horizon II**, a black-and-white palette for One UI on the Galaxy S2
 | Keyboard keys | `#1F1F1F` |
 | Keyboard key text | `#F2F2F2` |
 | Keyboard function keys | `#E8E8E8` |
-| Home screen labels / status bar | Light (the Hands wallpaper is dark) |
+| Home screen labels / status bar | Light (the grain wallpaper is dark) |
 
 ### Quick panel
 
@@ -76,15 +76,15 @@ Theme: **Fog Horizon II**, a black-and-white palette for One UI on the Galaxy S2
 | Setting | Value |
 |---|---|
 | Clock style | Stacked, thin weight |
-| Clock colour | `#F2F2F2` on the Hands wallpaper (`#1A1C1A` was for the pale Fog photos) |
+| Clock colour | `#F2F2F2` on the grain wallpaper (`#1A1C1A` was for the pale Fog photos) |
 | Notifications | Icons only, or cards at ~70% transparency |
 
 ## Wallpapers
 
 | File | Screen | Processing |
 |---|---|---|
-| `wallpapers/hands-ascii-lock-1440x3120.jpg` | Lock | Resized from the 1772×3840 original |
-| `wallpapers/hands-ascii-home-blurred-1440x3120.jpg` | Home | Gaussian blur 48 px, brightness 80% (matches One UI's blur) |
+| `wallpapers/grain-lock-1440x3120.jpg` | Lock | Warm amber-to-plum grain gradient, converted from the 1440×3120 PNG |
+| `wallpapers/grain-home-1440x3120.jpg` | Home | Monochrome grain gradient, converted from the 1440×3120 PNG, no blur needed |
 
 ## Icon notes
 
